@@ -4,282 +4,212 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lasavo Defence Drones | ISR Multi-Rotor Solution</title>
+
+    <!-- Tailwind -->
     <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
-    
+
     <style>
-        / Charcoal Background with Ember Red Accents /
+        /* Global Theme */
         body { 
             font-family: 'Inter', sans-serif; 
-            background-color: #000000; / Dark Charcoal Gray /
-            color: #f5f5f5; / Bright Off-White/Silver /
-            style="background-image: url('"dji-air-3-3.jpg"')
-        }
-        .hero-bg {
-            / Now using non-functional absolute path as requested /
-            background: linear-gradient(180deg, rgba(33, 33, 33, 0.98) 0%, rgba(33, 33, 33, 0.9) 100%), 
-                        url('dji-air-3.jpg"') no-repeat center center;
+            background-color: #000000;
+            color: #f5f5f5;
+            background-image: url("dji-air-3-3.jpg");
             background-size: cover;
-            border-bottom: 4px solid #ef4444; / Ember Red line /
+            background-position: center;
+            background-attachment: fixed;
         }
+
+        /* Hero Background */
+        .hero-bg {
+            background:
+                linear-gradient(
+                    180deg,
+                    rgba(33, 33, 33, 0.98) 0%,
+                    rgba(33, 33, 33, 0.9) 100%
+                ),
+                url("dji-air-3.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            border-bottom: 4px solid #ef4444;
+        }
+
+        /* Text Gradient */
         .text-gradient {
-            / Gradient from a deep red to a lighter red /
-            background-image: linear-gradient(to right, #b91c1c, #ef4444); 
+            background-image: linear-gradient(to right, #b91c1c, #ef4444);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
+
         .section-highlight {
             color: #ef4444;
         }
+
         .list-icon {
-            color: #fcd34d; / Yellow/Amber for checkmarks /
+            color: #fcd34d;
         }
+
         .card-hover {
             transition: all 0.3s ease;
             background-color: #2a2a2a;
         }
+
         .card-hover:hover {
             box-shadow: 0 0 15px rgba(239, 68, 68, 0.5); 
             border-color: #ef4444;
         }
-        / Style for mathematical notation from original file /
+
         .math-spec {
             font-weight: bold;
             color: #ef4444;
         }
     </style>
 </head>
+
 <body class="antialiased">
 
-    <!-- Header & Hero Section -->
-    <header class="hero-bg py-20 md:py-32 rounded-b-xl shadow-2xl">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h1 class="text-5xl md:text-7xl font-extrabold mb-4 leading-tight">
-                <span class="text-gradient">LASAVO:</span> ISR MULTI-ROTOR SYSTEM
-            </h1>
-            <p class="text-xl md:text-3xl text-gray-300 font-light mb-8 max-w-4xl mx-auto">
-                The Trusted Indian Solution. Zero dependence on foreign adversaries. Maximize tactical advantage with non-Chinese, sovereign surveillance.
-            </p>
-            <div class="space-y-4 sm:space-y-0 sm:space-x-6">
-                <a href="#compliance" class="inline-block bg-white-600 hover:bg-white-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
-                    Technical Specification Overview
-                </a>
-                <a href="#size-class" class="inline-block bg-transparent border border-gray-500 hover:border-white-600 text-gray-300 hover:text-white font-bold py-3 px-8 rounded-full transition duration-300">
-                    Explore Compact Design
-                </a>
-            </div>
-        </div>
-    </header>
-
-    <!-- Section 1: Indigenous & Secure Mandate -->
-    <section class="py-16 md:py-24">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                <!-- Text Content -->
-                <div class="lg:pr-10">
-                    <span class="section-highlight font-semibold uppercase tracking-wider">National Integrity, Tactical Edge</span>
-                    <h2 class="text-4xl font-extrabold mt-3 mb-6">
-                        100% INDIAN-MADE, ZERO RISK
-                    </h2>
-                    <p class="text-gray-400 text-lg mb-6">
-                        The Lasavo UAV platform is co-engineered for your customized needs to <b>eliminate</b> all <b>Chinese-origin components</b>, guaranteeing zero backdoors and complete data security. Our commitment aligns strictly with the Indian Defence procurement mandate.
-                    </p>
-                    <ul class="space-y-3 text-gray-300">
-                        <li class="flex items-start">
-                            <i class="fas fa-check-circle list-icon text-xl mt-1 mr-3 flex-shrink-0"></i>
-                            <span class="font-medium">
-                                Non-Chinese Sourcing: Core systems (Flight Controller, GNSS, Gimbal) from high-integrity partners.
-                            </span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-check-circle list-icon text-xl mt-1 mr-3 flex-shrink-0"></i>
-                            <span class="font-medium">
-                                Aatmanirbhar Compliant: Final integration, testing, and full field support in India.
-                            </span>
-                        </li>
-                    </ul>
-                </div>
-                <!-- Image Placeholder: Illustrating Secure Components -->
-                <div class="relative h-96 rounded-xl overflow-hidden shadow-2xl">
-                    <!-- Now using non-functional absolute path as requested -->
-                    <img src="dji-air-3-3.jpg" alt="Secure Avionics Components" class="w-full h-full object-cover opacity-90">
-                    <div class="absolute inset-0 bg-gray-900/40 flex items-end p-6">
-                        <p class="text-sm font-semibold text-white/80">
-                            Rigorous quality control ensures component integrity and security adherence.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Section 2: Compact Size Class Reference -->
-    <section class="py-16 md:py-24 bg-gray-800/50" id="size-class">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12">
-                <span class="section-highlight font-semibold uppercase tracking-wider">Tactical Deployment Profile</span>
-                <h2 class="text-4xl font-extrabold mt-3">
-                    COMPACT, FOLDABLE, FIELD-READY
-                </h2>
-            </div>
-            <p class="text-center text-gray-400 text-lg mb-12 max-w-3xl mx-auto">
-                The Lasavo platform is engineered of class, offering superior portability and rapid deployment capability while still providing the resilience required for defence operations.
-            </p>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Size Reference 1: DJI Air 3 Reference -->
-                <div class="bg-gray-900/80 p-6 rounded-xl shadow-lg border border-gray-700 card-hover">
-                    <div class="relative h-64 mb-4 rounded-lg overflow-hidden">
-                        <!-- Now using non-functional absolute path as requested -->
-                        <img src="dji-air-3-2.jpg" alt="DJI Air 3 Reference" class="w-full h-full object-cover opacity-90">
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">
-                        Common Threat Profile: DJI Air 3
-                    </h3>
-                    <p class="text-gray-400 text-sm mt-2">
-                        DJI Air 3 — consumer/prosumer <span class="math-spec">0.4–0.6 m</span> class quadcopter.
-                    </p>
-                    <p class="section-highlight font-semibold mt-1 text-base">
-                        Typical recovery area: <span class="math-spec">2 x 2 m</span>.
-                    </p>
-                </div>
-                <!-- Size Reference 2: Parrot ANAFI Reference -->
-                <div class="bg-gray-900/80 p-6 rounded-xl shadow-lg border border-gray-700 card-hover">
-                    <div class="relative h-64 mb-4 rounded-lg overflow-hidden">
-                        <!-- Now using non-functional absolute path as requested -->
-                        <img src="dji-air-3-1.jpg" alt="Parrot ANAFI Reference" class="w-full h-full object-cover opacity-90">
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">
-                        Common Threat Profile: Parrot ANAFI
-                    </h3>
-                    <p class="text-gray-400 text-sm mt-2">
-                        Parrot ANAFI family — compact class UAVs (including thermal/Gov variants).
-                    </p>
-                    <p class="section-highlight font-semibold mt-1 text-base">
-                        Typical recovery area: <span class="math-spec">2 x 2 m</span>.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Section 3: Core ISR Performance (Image-Text Layout) -->
-    <section class="py-16 md:py-24" id="performance">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16 lg:mb-24">
-                <!-- Image Placeholder: Performance -->
-                <div class="relative h-96 rounded-xl overflow-hidden shadow-2xl order-2 lg:order-1">
-                    <!-- Now using non-functional absolute path as requested -->
-                    <img src="C:\Users\chetn\Downloads\dji-air-3.jpg" alt="Mission Endurance Visual" class="w-full h-full object-cover opacity-90">
-                    <p class="absolute bottom-4 left-4 text-xs font-medium bg-black/60 p-1.5 rounded-md text-gray-200">
-                        Powering <span class="math-spec">4-5 km </span> deep-penetration missions in diverse terrain.
-                    </p>
-                </div>
-                <!-- Text Content -->
-                <div class="lg:pl-10 order-1 lg:order-2">
-                    <span class="section-highlight font-semibold uppercase tracking-wider">Operational Parameters</span>
-                    <h3 class="text-4xl font-extrabold mt-3 mb-4 text-white">
-                        Endurance, Resilience, and Reach
-                    </h3>
-                    <p class="text-gray-400 text-lg mb-6">
-                        The platform is engineered for <span class="math-spec">30 to 45 minutes of ISR flight with a robust <span class="math-spec">5 \text{ km}</span> two-way link, ensuring mission longevity and reliable command and control.
-                    </p>
-                    <div class="space-y-4">
-                        <div class="bg-gray-800 p-4 rounded-lg flex items-start border-l-4 border-red-600">
-                            <i class="fas fa-video text-2xl text-white-400 flex-shrink-0 mr-4 mt-1"></i>
-                            <span class="text-gray-300">
-                                VIDEO: <span class="math-spec">Day/Night</span> live feed with low-latency transmission.
-                            </span>
-                        </div>
-                        <div class="bg-gray-800 p-4 rounded-lg flex items-start border-l-4 border-red-600">
-                            <i class="fas fa-wind text-2xl text-red-400 flex-shrink-0 mr-4 mt-1"></i>
-                            <span class="text-gray-300">
-                                RESILIENCE: Operational in <span class="math-spec">-10^{\circ}\text{C} to +50^{\circ}\text{C}</span> and withstands <span class="math-spec">30 \text{ knot}</span> winds.
-                            </span>
-                        </div>
-                        <div class="bg-gray-800 p-4 rounded-lg flex items-start border-l-4 border-red-600">
-                            <i class="fas fa-satellite-dish text-2xl text-red-400 flex-shrink-0 mr-4 mt-1"></i>
-                            <span class="text-gray-300">
-                                AUTONOMY: Dual NavIC + GPS navigation for robust auto-launch and <span class="math-spec">5 \text{ m} \times 5 \text{ m}</span> recovery.
-                            </span>
-                           
-
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
- <span class="text-pink-300">
-
-1. DJI Air 3 (operational view). Compact quadcopter in folded/ready posture — dual-camera gimbal visible. (Source: DJI official).
-Caption suggestion: “DJI Air 3 — consumer/prosumer 0.4–0.6 m class quadcopter. Typical recovery area: 2×2 m.”
-
-
-
-Bottom row — Parrot ANAFI (family / Gov variants)
-2. Parrot ANAFI (flight view). Lightweight foldable quadcopter used in inspection and public-safety roles.
-Caption suggestion: “Parrot ANAFI family — compact 0.4–0.6 m class UAVs (including thermal/Gov variants). Typical recovery area: 2×2 m.”
-                            <span class="text-gray-300">
-    </section>
-
-    <!-- Section 4: Technical Compliance (Redesigned to remove financial/quantity terms) -->
-    <section class="py-16 md:py-24 bg-gray-800/50" id="compliance">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-4xl font-extrabold text-center mb-10 text-red-400">
-                TECHNICAL COMPLIANCE & PLATFORM READINESS
-            </h2>
-            <div class="bg-gray-900 p-8 rounded-xl shadow-lg overflow-x-auto border border-gray-700">
-                <table class="min-w-full divide-y divide-gray-700">
-                    <thead>
-                        <tr>
-                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Technical Requirement</th>
-                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Lasavo Specification</th>
-                            <th class="px-6 py-3 text-center text-xs font-medium text-gray-300 uppercase tracking-wider">Compliance Status</th>
-                        </tr>
-                    </thead>
-                    <tbody class="divide-y divide-gray-700">
-                        <tr class="hover:bg-gray-700 transition duration-150">
-                            <td class="px-6 py-4 whitespace-nowrap font-medium text-white">Non-Adversarial Origin & Components</td>
-                            <td class="px-6 py-4 whitespace-nowrap text-white-400 font-semibold">100% Indian Make / Non-Chinese Sourcing</td>
-                            <td class="px-6 py-4 whitespace-nowrap text-center text-white-500 font-bold">YES</td>
-                        </tr>
-                        <tr class="hover:bg-gray-700 transition duration-150">
-                            <td class="px-6 py-4 whitespace-nowrap font-medium text-white">Flight Duration / Link Range</td>
-                            <td class="px-6 py-4 whitespace-nowrap text-red-400 font-semibold"><span class="math-spec">30-45 \text{ min}</span> / <span class="math-spec">4-5 \text{ km}</span> Two-Way Link</td>
-                            <td class="px-6 py-4 whitespace-nowrap text-center text-green-500 font-bold">YES</td>
-                        </tr>
-                        <tr class="hover:bg-gray-700 transition duration-150">
-                            <td class="px-6 py-4 whitespace-nowrap font-medium text-white">Navigation / Integration Standards</td>
-                            <td class="px-6 py-4 whitespace-nowrap text-red-400 font-semibold">NavIC + GPS, Auto-Launch/Return, Open SDK/API</td>
-                            <td class="px-6 py-4 whitespace-nowrap text-center text-green-500 font-bold">YES</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-            <p class="mt-8 text-center text-white-400 text-sm">
-                The Lasavo platform is engineered to exceed all foundational technical parameters for tactical ISR deployment.
-            </p>
-        </div>
-    </section>
-
-    <!-- Footer / CTA -->
-    <footer class="bg-black border-t border-red-700/50 py-12 rounded-t-xl">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h3 class="text-3xl font-bold mb-4 text-red-400">
-                INITIATE RAPID DEPLOYMENT.
-            </h3>
-            <p class="text-gray-400 mb-8 max-w-2xl mx-auto">
-                Our secure supply chain and efficient assembly model ensure fast delivery. Contact us to secure your sovereign ISR advantage.
-            </p>
-            <a href="#" class="inline-block bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full text-lg shadow-lg transition duration-300 transform hover:scale-105">
-                Contact Lasavo Procurement Team
+<!-- HERO -->
+<header class="hero-bg py-20 md:py-32 rounded-b-xl shadow-2xl">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-4">
+            <span class="text-gradient">LASAVO:</span> ISR MULTI-ROTOR SYSTEM
+        </h1>
+        <p class="text-xl md:text-3xl text-gray-300 font-light mb-8 max-w-4xl mx-auto">
+            The Trusted Indian Solution. Zero dependence on foreign adversaries.
+        </p>
+        <div class="space-x-4">
+            <a href="#compliance" class="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full shadow-lg">
+                Technical Overview
             </a>
-            <p class="mt-8 text-gray-500 text-sm">
-                Lasavo Pvt. Ltd. | Building India's Defence Technology Edge.
+            <a href="#size-class" class="border border-gray-500 hover:border-red-500 text-gray-300 hover:text-white font-bold py-3 px-8 rounded-full">
+                Explore Design
+            </a>
+        </div>
+    </div>
+</header>
+
+<!-- SECTION 1 -->
+<section class="py-20">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+            <span class="section-highlight font-semibold uppercase tracking-wider">
+                National Integrity, Tactical Edge
+            </span>
+            <h2 class="text-4xl font-extrabold mt-3 mb-6">
+                100% INDIAN-MADE, ZERO RISK
+            </h2>
+            <p class="text-gray-400 text-lg mb-6">
+                Lasavo UAV platforms are engineered to eliminate all Chinese-origin components, ensuring full data sovereignty and zero backdoors.
+            </p>
+            <ul class="space-y-4">
+                <li class="flex items-start">
+                    <i class="fas fa-check-circle list-icon text-xl mr-3 mt-1"></i>
+                    <span>Non-Chinese flight controllers, GNSS, and gimbal systems</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check-circle list-icon text-xl mr-3 mt-1"></i>
+                    <span>Fully assembled, tested, and supported in India</span>
+                </li>
+            </ul>
+        </div>
+
+        <div class="relative h-96 rounded-xl overflow-hidden shadow-2xl">
+            <img src="dji-air-3-3.jpg" class="w-full h-full object-cover opacity-90" alt="Secure Avionics">
+            <div class="absolute inset-0 bg-black/40 flex items-end p-6">
+                <p class="text-sm font-semibold text-white/80">
+                    Defence-grade component integrity assurance
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SIZE CLASS -->
+<section id="size-class" class="py-20 bg-gray-900/70">
+    <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-4xl font-extrabold text-center mb-12">
+            COMPACT, FOLDABLE, FIELD-READY
+        </h2>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="card-hover p-6 rounded-xl border border-gray-700">
+                <img src="dji-air-3-2.jpg" class="rounded-lg mb-4" alt="DJI Air 3">
+                <h3 class="text-xl font-bold mb-2">DJI Air 3 (Threat Class)</h3>
+                <p class="text-gray-400">0.4–0.6 m class quadcopter</p>
+            </div>
+
+            <div class="card-hover p-6 rounded-xl border border-gray-700">
+                <img src="dji-air-3-1.jpg" class="rounded-lg mb-4" alt="Parrot Anafi">
+                <h3 class="text-xl font-bold mb-2">Parrot ANAFI (Threat Class)</h3>
+                <p class="text-gray-400">Compact ISR-capable UAV</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PERFORMANCE -->
+<section class="py-20">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+        <img src="dji-air-3.jpg" class="rounded-xl shadow-2xl" alt="Mission Endurance">
+        <div>
+            <span class="section-highlight uppercase font-semibold">Operational Parameters</span>
+            <h3 class="text-4xl font-extrabold mt-3 mb-6">
+                Endurance, Reach, Reliability
+            </h3>
+            <p class="text-gray-400 mb-6">
+                30–45 minutes endurance with a secure 4–5 km two-way encrypted link.
             </p>
         </div>
-    </footer>
+    </div>
+</section>
+
+<!-- COMPLIANCE -->
+<section id="compliance" class="py-20 bg-gray-900/70">
+    <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-4xl font-extrabold text-center text-red-400 mb-10">
+            TECHNICAL COMPLIANCE
+        </h2>
+
+        <div class="overflow-x-auto bg-gray-900 p-8 rounded-xl border border-gray-700">
+            <table class="min-w-full divide-y divide-gray-700">
+                <tbody>
+                    <tr>
+                        <td class="py-3 font-medium">Non-Chinese Components</td>
+                        <td class="py-3 text-green-500 font-bold">YES</td>
+                    </tr>
+                    <tr>
+                        <td class="py-3 font-medium">Flight Endurance</td>
+                        <td class="py-3 text-green-500 font-bold">30–45 min</td>
+                    </tr>
+                    <tr>
+                        <td class="py-3 font-medium">Secure Navigation</td>
+                        <td class="py-3 text-green-500 font-bold">NavIC + GPS</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-12 bg-black border-t border-red-700/40 text-center">
+    <h3 class="text-3xl font-bold text-red-400 mb-4">
+        INITIATE RAPID DEPLOYMENT
+    </h3>
+    <p class="text-gray-400 mb-6">
+        Sovereign ISR platforms engineered for India’s defence forces.
+    </p>
+    <p class="text-gray-500 text-sm">
+        © Lasavo Pvt. Ltd.
+    </p>
+</footer>
 
 </body>
 </html>
